@@ -1,4 +1,4 @@
-📘 DSA with Python
+                                                      📘 DSA with Python
 
 Welcome to the Data Structures and Algorithms (DSA) with Python course repository!  
 This repo is designed to help learners strengthen their problem-solving skills and master the fundamentals of DSA using Python.
@@ -17,19 +17,21 @@ This course covers:
 
 📅 Course Content
 
-Week   	Topics
-Week 1	Introduction to DSA & Python Basics
-Week 2	Control Statements & Functions
-Week 3	Python Data Types & Strings
-Week 4	Arrays & Recursion
-Week 5	Searching & Sorting
-Week 6	Advanced Sorting & Backtracking
-Week 7	Stack
-Week 8	Queue
-Week 9	Linked List
-Week 10	Trees & Heap
-Week 11	Graph & Hashing
-Week 12	Algorithm Analysis, Project & Revision
+| Name    | Topics                                      |
+|---------|---------------------------------------------|
+| Week 1  | Introduction to DSA & Python Basics         |
+| Week 2  | Control Statements & Functions              |
+| Week 3  | Python Data Types & Strings                 |
+| Week 4  | Arrays & Recursion                          |
+| Week 5  | Searching & Sorting                         |
+| Week 6  | Advanced Sorting & Backtracking             |
+| Week 7  | Stack                                       |
+| Week 8  | Queue                                       |
+| Week 9  | Linked List                                 |
+| Week 10 | Trees & Heap                                |
+| Week 11 | Graph & Hashing                             |
+| Week 12 | Algorithm Analysis, Project & Revision      |
+
 
 ---
 
